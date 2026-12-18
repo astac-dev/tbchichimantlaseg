@@ -13,3 +13,4 @@
   - **Nueva sección institucional — Mundo Escolar Minecraft:** Se creó la página interactiva `mundominecraft.html` junto con `css/minecraft.css` y `js/minecraft.js`, con portada común y 3 vistas diferenciadas por audiencia (*Estudiantes*, *Padres y Tutores*, *Docentes*), acordeones *mobile-first* de comandos y FAQ, y botones de copiado rápido para los datos de conexión.
   - Se integró la sección `#mundo-minecraft` y los enlaces de navegación en `index.php`, y se actualizó `.env.example` con variables de ejemplo para despliegue FTP (manteniendo `.env` excluido de Git).
   - Se publicó la actualización en el servidor de producción (`tbchichimantlaseg.edu.mx`).
+  - **Seguridad en Mundo Escolar Minecraft:** Se retiraron la dirección pública y el puerto del servidor de `mundominecraft.html` para evitar accesos externos no autorizados; ahora se indica a los estudiantes solicitar los datos de conexión vigentes directamente a su docente.
