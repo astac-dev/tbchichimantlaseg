@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<title>Mundo Escolar Minecraft | Plataforma Educativa de Ciudadanía, Economía y Colaboración</title>
+		<meta name="description" content="Descubre nuestro laboratorio virtual escolar en Minecraft: un entorno seguro multiplataforma donde los estudiantes aprenden oficios, educación financiera, cultura contributiva, convivencia digital y desarrollo comunitario rural.">
+
+		<!-- Open Graph / Redes Sociales -->
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="Mundo Escolar Minecraft | Telebachillerato Chichimantla Segundo">
+		<meta property="og:description" content="Laboratorio virtual escolar en Minecraft: oficios, educación financiera, cultura contributiva, convivencia digital y desarrollo comunitario rural.">
+		<meta property="og:image" content="./img/logo-alt.jpg">
+
+		<!-- Google font -->
+		<link href="https://fonts.googleapis.com/css?family=Lato:700%7CMontserrat:400,600,700" rel="stylesheet">
+
+		<!-- Bootstrap -->
+		<link type="text/css" rel="stylesheet" href="css/bootstrap.min.css"/>
+
+		<!-- Font Awesome Icon -->
+		<link rel="stylesheet" href="css/font-awesome.min.css">
+
+		<!-- Custom stylesheets -->
+		<link type="text/css" rel="stylesheet" href="css/style.css"/>
+		<link type="text/css" rel="stylesheet" href="css/minecraft.css"/>
+
+		<!--[if lt IE 9]>
+		  <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+		  <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+		<![endif]-->
+
+		<!-- Favicon -->
+		<link rel="icon" type="image/jpeg" href="./img/logo-alt.jpg">
+	</head>
+	<body class="mc-page">
+
+		<!-- Header -->
+		<header id="header" class="mc-header">
+			<div class="container">
+				<div class="navbar-header">
+					<div class="navbar-brand">
+						<div class="mc-brand-wrap">
+							<a class="logo" href="index.php" title="Volver al portal del Telebachillerato Chichimantla Segundo">
+								<img src="./img/logo-alt.jpg" alt="Logo Telebachillerato Chichimantla Segundo">
+							</a>
+							<a href="#inicio" class="mc-brand-text">
+								Mundo Escolar Minecraft
+								<small>Telebachillerato Chichimantla Segundo</small>
+							</a>
+						</div>
+					</div>
+
+					<!-- Mobile toggle -->
+					<button class="navbar-toggle" type="button" aria-label="Abrir menú de navegación">
+						<span></span>
+					</button>
+				</div>
+
+				<!-- Navigation -->
+				<nav id="nav" aria-label="Navegación principal Mundo Escolar Minecraft">
+					<ul class="main-menu nav navbar-nav navbar-right">
+						<li><a href="#inicio">Inicio</a></li>
+						<li><a href="#vista-alumnos" class="mc-nav-view active-nav" data-view="alumnos">Estudiantes</a></li>
+						<li><a href="#vista-padres" class="mc-nav-view" data-view="padres">Padres y Tutores</a></li>
+						<li><a href="#vista-docentes" class="mc-nav-view" data-view="docentes">Docentes</a></li>
+						<li><a href="#como-conectarse" class="nav-cta-btn"><i class="fa fa-plug"></i> Cómo conectarse</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+		<!-- /Header -->
+
+		<!-- PORTADA INSTITUCIONAL (#inicio) -->
+		<section id="inicio" class="mc-hero">
+			<div class="container text-center">
+				<div>
+					<a href="index.php" class="mc-breadcrumb-back">
+						<i class="fa fa-arrow-left"></i> Volver al sitio del Telebachillerato Chichimantla Segundo
+					</a>
+				</div>
+
+				<div class="mc-badge">
+					Innovación Educativa · Aprendizaje Basado en Proyectos · Cross-Play
+				</div>
+
+				<h1>Mundo Escolar Minecraft: Aprender Haciendo en Comunidad</h1>
+
+				<p class="mc-hero-subtitle">
+					Un aula virtual segura, gratuita y accesible desde celular o computadora, donde nuestros estudiantes viven en la práctica la <strong>colaboración por oficios, la educación financiera realista, la cultura contributiva y la construcción de obras comunitarias rurales</strong>.
+				</p>
+
+				<!-- Selector Visual de las 3 Vistas -->
+				<div class="mc-audience-grid" role="group" aria-label="Selector de audiencia">
+					<div class="mc-audience-col">
+						<article class="mc-audience-card is-active" data-audience="alumnos" tabindex="0" role="button" aria-label="Ir a la vista de Estudiantes">
+							<div>
+								<span class="mc-audience-icon" aria-hidden="true">🎒</span>
+								<h3>Estudiantes</h3>
+								<p>Cómo conectarte, elegir tu oficio, usar el Banco, el SAT, proteger tu casa y consultar todos tus comandos.</p>
+							</div>
+							<span class="mc-audience-cta">Ir a la guía de Estudiantes &rarr;</span>
+						</article>
+					</div>
+
+					<div class="mc-audience-col">
+						<article class="mc-audience-card" data-audience="padres" tabindex="0" role="button" aria-label="Ir a la vista de Padres y Tutores">
+							<div>
+								<span class="mc-audience-icon" aria-hidden="true">👨‍👩‍👧‍👦</span>
+								<h3>Padres y Tutores</h3>
+								<p>Qué aprenden sus hijos, cómo garantizamos seguridad digital sin violencia y cómo apoyar desde casa.</p>
+							</div>
+							<span class="mc-audience-cta">Información para Padres y Tutores &rarr;</span>
+						</article>
+					</div>
+
+					<div class="mc-audience-col">
+						<article class="mc-audience-card" data-audience="docentes" tabindex="0" role="button" aria-label="Ir a la vista de Docentes">
+							<div>
+								<span class="mc-audience-icon" aria-hidden="true">🎓</span>
+								<h3>Docentes</h3>
+								<p>Modelo pedagógico, vinculación curricular, evaluación basada en evidencias y proyectos ABP.</p>
+							</div>
+							<span class="mc-audience-cta">Ver enfoque para Docentes &rarr;</span>
+						</article>
+					</div>
+				</div>
+
+				<!-- 4 Indicadores Clave -->
+				<div class="mc-indicators">
+					<div class="row">
+						<div class="col-md-3 col-sm-6">
+							<div class="mc-indicator-item">
+								<div class="mc-indicator-icon"><i class="fa fa-mobile"></i></div>
+								<div>
+									<strong>Multiplataforma</strong>
+									<span>Funciona en Android, iOS y PC (Bedrock y Java) sin instalar apps externas.</span>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-3 col-sm-6">
+							<div class="mc-indicator-item">
+								<div class="mc-indicator-icon"><i class="fa fa-shield"></i></div>
+								<div>
+									<strong>Entorno Escolar Seguro</strong>
+									<span>Combate entre alumnos (PvP) desactivado e ítems destructivos bloqueados.</span>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-3 col-sm-6">
+							<div class="mc-indicator-item">
+								<div class="mc-indicator-icon"><i class="fa fa-bank"></i></div>
+								<div>
+									<strong>Economía y Ciudadanía Real</strong>
+									<span>8 oficios, precios por oferta/demanda, créditos, SAT Escolar y 8 Obras Rurales.</span>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-3 col-sm-6">
+							<div class="mc-indicator-item">
+								<div class="mc-indicator-icon"><i class="fa fa-bar-chart"></i></div>
+								<div>
+									<strong>Evaluación Transparente</strong>
+									<span>Evidencias objetivas de participación, solidaridad y cumplimiento.</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- /PORTADA INSTITUCIONAL -->
+
+		<!-- BARRA FIJA DE PESTAÑAS POR AUDIENCIA -->
+		<div id="selector-vistas" class="mc-tabs-bar">
+			<div class="container">
+				<div class="mc-tabs-list" role="tablist" aria-label="Vistas por audiencia">
+					<button type="button" class="mc-tab-btn active" role="tab" aria-selected="true" aria-controls="vista-alumnos" data-tab="alumnos">
+						<span aria-hidden="true">🎒</span> Estudiantes
+					</button>
+					<button type="button" class="mc-tab-btn" role="tab" aria-selected="false" aria-controls="vista-padres" data-tab="padres">
+						<span aria-hidden="true">👨‍👩‍👧‍👦</span> Padres y Tutores
+					</button>
+					<button type="button" class="mc-tab-btn" role="tab" aria-selected="false" aria-controls="vista-docentes" data-tab="docentes">
+						<span aria-hidden="true">🎓</span> Docentes y Directivos
+					</button>
+				</div>
+			</div>
+		</div>
+
+		<!-- CONTENEDOR DE LAS 3 VISTAS -->
+		<main class="mc-views-wrapper">
+			<div class="container">
+
+				<!-- ===================================================== -->
+				<!-- VISTA 1: ESTUDIANTES                                  -->
+				<!-- ===================================================== -->
+				<section id="vista-alumnos" class="mc-view-panel active" role="tabpanel" aria-hidden="false">
+
+					<!-- 1.1 Bienvenida y Qué se Espera de Ti -->
+					<div class="mc-view-banner">
+						<span class="mc-view-tag tag-alumnos">Vista Estudiantes</span>
+						<h2>Tu comunidad virtual: aquí construyes, colaboras y haces crecer la aldea</h2>
+						<p>
+							Este servidor no es solo para jugar libremente: es un <strong>proyecto escolar vivo</strong> donde cada acción cuenta. Lo que se espera de ti como estudiante es:
+						</p>
+						<div class="mc-expect-list">
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">1</span>
+								<div><strong>Elegir un oficio y aportar a la cadena productiva</strong> del grupo (nadie produce todo solo; todos nos necesitamos).</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">2</span>
+								<div><strong>Cuidar tu espacio y respetar las construcciones ajenas</strong>, escriturando tu terreno y acordando permisos antes de trabajar en casa de un compañero.</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">3</span>
+								<div><strong>Participar en la economía escolar con responsabilidad:</strong> vender tus recursos, comerciar con compañeros, donar al Banco Comunitario, usar el crédito de forma productiva y cumplir tus declaraciones del SAT Escolar.</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">4</span>
+								<div><strong>Construir en equipo las 8 Obras Comunitarias Rurales</strong> que benefician a toda la aldea.</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">5</span>
+								<div><strong>Mantener una convivencia respetuosa</strong> en el chat y en el juego.</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- 1.2 Cómo Conectarte al Servidor -->
+					<div id="como-conectarse" class="mc-connect-card">
+						<h3><i class="fa fa-globe"></i> Cómo Conectarte al Servidor</h3>
+						<p class="mc-connect-subtitle">Conexión por Internet <em>(Android, iOS y Windows Bedrock)</em> — toca <strong>Copiar</strong> para pegarlo directo en Minecraft.</p>
+
+						<div class="mc-connect-grid">
+							<div class="mc-connect-field">
+								<span class="mc-connect-label">Nombre del servidor</span>
+								<div class="mc-connect-value-row">
+									<span class="mc-connect-value">Mundo Escolar</span>
+									<button type="button" class="mc-copy-btn" data-copy="Mundo Escolar" data-copy-label="Nombre del servidor">
+										<i class="fa fa-copy"></i> Copiar
+									</button>
+								</div>
+							</div>
+
+							<div class="mc-connect-field">
+								<span class="mc-connect-label">Dirección del servidor</span>
+								<div class="mc-connect-value-row">
+									<span class="mc-connect-value">lr-comcast.tun.ply.gg</span>
+									<button type="button" class="mc-copy-btn" data-copy="lr-comcast.tun.ply.gg" data-copy-label="Dirección lr-comcast.tun.ply.gg">
+										<i class="fa fa-copy"></i> Copiar
+									</button>
+								</div>
+							</div>
+
+							<div class="mc-connect-field">
+								<span class="mc-connect-label">Puerto</span>
+								<div class="mc-connect-value-row">
+									<span class="mc-connect-value">19132</span>
+									<button type="button" class="mc-copy-btn" data-copy="19132" data-copy-label="Puerto 19132">
+										<i class="fa fa-copy"></i> Copiar
+									</button>
+								</div>
+							</div>
+						</div>
+
+						<p class="mc-connect-note">
+							<strong>Nota:</strong> No necesitas descargar programas extra ni cuenta Java; entras con tu cuenta normal de Minecraft Bedrock. Si te conectas desde la red local escolar o desde PC Java Edition, solicita la dirección local vigente a tu docente.
+						</p>
+					</div>
+
+					<!-- 1.3 Tu Ruta Paso a Paso Dentro del Servidor -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-map-signs"></i> Tu Ruta Paso a Paso Dentro del Servidor</h3>
+
+						<div class="mc-step-item">
+							<span class="mc-step-dot">1</span>
+							<h4>Llega a la zona de trabajo</h4>
+							<p>Al entrar, usa <code>/trabajos</code> o los carteles de teletransporte para conocer la aldea, el Banco Comunitario, el Banco Privado y la Tesorería.</p>
+						</div>
+
+						<div class="mc-step-item">
+							<span class="mc-step-dot">2</span>
+							<h4>Elige tu oficio escolar (<code>/rol</code> o Atril de Roles)</h4>
+							<div class="mc-roles-grid">
+								<div class="mc-role-card">
+									<div class="mc-role-head"><span aria-hidden="true">🐄</span> Ganadero</div>
+									<p>Crianza sostenible, lana, cuero y miel.</p>
+									<span class="mc-role-perk">Cría gemela y lana extra</span>
+								</div>
+								<div class="mc-role-card">
+									<div class="mc-role-head"><span aria-hidden="true">🌾</span> Granjero</div>
+									<p>Cultivos nativos variados.</p>
+									<span class="mc-role-perk">Cosecha y replantado con 1 toque + cosecha extra</span>
+								</div>
+								<div class="mc-role-card">
+									<div class="mc-role-head"><span aria-hidden="true">🍲</span> Cocinero</div>
+									<p>Platillos nutritivos con valor agregado.</p>
+									<span class="mc-role-perk">Porciones extra y mayor saturación</span>
+								</div>
+								<div class="mc-role-card">
+									<div class="mc-role-head"><span aria-hidden="true">🪓</span> Talador</div>
+									<p>Madera y reforestación responsable.</p>
+									<span class="mc-role-perk">Tala rápida y brotes acelerados</span>
+								</div>
+								<div class="mc-role-card">
+									<div class="mc-role-head"><span aria-hidden="true">⛏️</span> Minero</div>
+									<p>Carbón, hierro, cobre y minerales.</p>
+									<span class="mc-role-perk">Prisa bajo tierra y mineral extra</span>
+								</div>
+								<div class="mc-role-card">
+									<div class="mc-role-head"><span aria-hidden="true">🛡️</span> Guardián</div>
+									<p>Resguardo nocturno y expediciones.</p>
+									<span class="mc-role-perk">Ahorro de armadura/armas y bono contra monstruos</span>
+								</div>
+								<div class="mc-role-card">
+									<div class="mc-role-head"><span aria-hidden="true">🏗️</span> Construcción</div>
+									<p>Diseño de casas y obras públicas.</p>
+									<span class="mc-role-perk">Prisa minera y menos daño por caída</span>
+								</div>
+								<div class="mc-role-card">
+									<div class="mc-role-head"><span aria-hidden="true">🧭</span> Exploración</div>
+									<p>Mapas, biomas y nuevas semillas.</p>
+									<span class="mc-role-perk">Velocidad y /aldea más rápido</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="mc-step-item">
+							<span class="mc-step-dot">3</span>
+							<h4>Escritura tu casa antes de construir</h4>
+							<ul class="mc-checklist">
+								<li><i class="fa fa-check-circle"></i> Al poner tu <strong>primer cofre</strong> en terreno libre proteges automáticamente <code>9 &times; 9</code> bloques.</li>
+								<li><i class="fa fa-check-circle"></i> Con la <strong>Pala de Oro</strong> (clic en 2 esquinas) delimitas tu terreno completo (<code>16 &times; 16</code> inicial) y con <code>/guardarmizona</code> guardas tu casa para volver con <code>/mizona</code>.</li>
+							</ul>
+						</div>
+
+						<div class="mc-step-item">
+							<span class="mc-step-dot">4</span>
+							<h4>Aporta al Banco Comunitario (Solidaridad)</h4>
+							<p>
+								Deposita al menos <strong>1 stack (64 ítems útiles)</strong> en los cofres públicos del Banco Comunitario para ganar <code>+5 pts</code> de convivencia diarios, subir de rango (<code>[Nuevo]</code> &rarr; <code>[Pilar]</code>), ganar terreno extra y obtener una <strong>deducción fiscal</strong> en el SAT.
+							</p>
+						</div>
+
+						<div class="mc-step-item">
+							<span class="mc-step-dot">5</span>
+							<h4>Usa el Banco Privado, tu Libreta y el SAT Escolar</h4>
+							<ul class="mc-checklist">
+								<li><i class="fa fa-check-circle"></i> Toca a los <strong>3 aldeanos del Banco Privado</strong> (<em>Mercado Agropecuario, Mercado Industrial y Banco de Créditos</em>) para vender/comprar a precios que suben o bajan según la escasez real del grupo, ampliar terreno o pedir un crédito productivo.</li>
+								<li><i class="fa fa-check-circle"></i> Abre tu <strong>Libreta Financiera y SAT</strong> (<code>/libreta</code> o tocando el libro en tu mano) para ver en vivo tu saldo (<code>CE</code>), tu RFC, tu crédito, tus impuestos y el avance de la Tesorería.</li>
+								<li><i class="fa fa-check-circle"></i> Visita los <strong>2 aldeanos de la Tesorería</strong> (<em>Módulo SAT</em> y <em>Tesorería Municipal</em>) para presentar tu declaración (<code>/sat declarar</code> y <code>/sat pagar</code>), mantener tu <strong>Opinión 32-D POSITIVA</strong> y <strong>votar (<code>/tesoreria votar</code>)</strong> por cuál de las <strong>8 Obras Rurales</strong> financiaremos y construiremos juntos:</li>
+							</ul>
+
+							<div class="mc-works-grid">
+								<div class="mc-work-chip"><span aria-hidden="true">💡</span> 1. Electrificación y Alumbrado</div>
+								<div class="mc-work-chip"><span aria-hidden="true">💧</span> 2. Agua Potable y Riego</div>
+								<div class="mc-work-chip"><span aria-hidden="true">🌱</span> 3. Vivero Ejidal</div>
+								<div class="mc-work-chip"><span aria-hidden="true">🏥</span> 4. Casa de Salud</div>
+								<div class="mc-work-chip"><span aria-hidden="true">🛤️</span> 5. Caminos Sacacosechas</div>
+								<div class="mc-work-chip"><span aria-hidden="true">🚨</span> 6. Protección Civil</div>
+								<div class="mc-work-chip"><span aria-hidden="true">📚</span> 7. Biblioteca y Escuela</div>
+								<div class="mc-work-chip"><span aria-hidden="true">🏪</span> 8. Mercado Ejidal Justo</div>
+							</div>
+
+							<div class="mc-callout">
+								<strong><i class="fa fa-exclamation-triangle"></i> ¿Qué pasa si pides un crédito y no lo pagas a tiempo?</strong><br>
+								Si vence el plazo y la prórroga, el sistema te traslada a la zona de <strong>Servicio Comunitario</strong> (justicia restaurativa), donde trabajas produciendo recursos para el salón hasta saldar tu deuda en <code>0 CE</code> y recuperar tu libertad. ¡Usa el crédito para producir, no para lujos que no puedes pagar!
+							</div>
+						</div>
+					</div>
+
+					<!-- 1.4 Acuerdos de Propiedad y Espacios Compartidos -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-home"></i> Acuerdos de Propiedad y Espacios Compartidos</h3>
+						<p>Para evitar conflictos por cofres u hornos dejados en casas de otros compañeros:</p>
+
+						<div class="mc-callout callout-info" style="margin-top: 0; margin-bottom: 18px;">
+							<strong>Regla clave:</strong> No pongas cofres ni hornos en una construcción ajena sin pedir permiso.
+						</div>
+
+						<p>Si invitas a alguien a tu casa o taller, elige el nivel de confianza correcto:</p>
+						<div class="mc-trust-grid">
+							<div class="mc-trust-card">
+								<h5>1. Visita</h5>
+								<p><code>/accesstrust &lt;compañero&gt;</code></p>
+								<p style="margin-bottom:0;"><em>Solo puertas, palancas y camas.</em></p>
+							</div>
+							<div class="mc-trust-card">
+								<h5>2. Préstamo de taller</h5>
+								<p><code>/containertrust &lt;compañero&gt;</code></p>
+								<p style="margin-bottom:0;"><em>Usa hornos/cofres sin construir ni dejar bloques ajenos.</em></p>
+							</div>
+							<div class="mc-trust-card">
+								<h5>3. Socio de obra</h5>
+								<p><code>/trust &lt;compañero&gt;</code></p>
+								<p style="margin-bottom:0;"><em>Construye y mueve bloques contigo.</em></p>
+							</div>
+							<div class="mc-trust-card">
+								<h5>4. Cuarto/local propio</h5>
+								<p><code>/subdivideclaims</code> + Pala de Oro</p>
+								<p style="margin-bottom:0;"><em>Asigna un subespacio delimitado dentro de tu terreno.</em></p>
+							</div>
+						</div>
+
+						<p style="margin-bottom: 0;">
+							Los cofres y hornos <strong>no se bloquean solos</strong>: si quieres privacidad en un cofre propio usa <code>/lock</code>; para ceder uno al dueño de una casa usa <code>/bolt transfer &lt;compañero&gt;</code>; para desbloquearlo usa <code>/unlock</code>.
+						</p>
+					</div>
+
+					<!-- 1.5 Comandos Esenciales del Estudiante (Acordeón Mobile-First) -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-terminal"></i> Comandos Esenciales del Estudiante (Optimizados para Celular)</h3>
+						<p>Toca una categoría para desplegarla y pulsa cualquier comando para copiarlo rápidamente.</p>
+
+						<div class="mc-accordion">
+							<div class="mc-acc-item open">
+								<button type="button" class="mc-acc-trigger" aria-expanded="true">
+									<span class="mc-acc-title"><i class="fa fa-compass"></i> Viaje rápido</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<div class="mc-cmd-list">
+										<button type="button" class="mc-cmd-pill" data-copy="/trabajos">/trabajos <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/aldea">/aldea <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/guardarmizona">/guardarmizona <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/mizona">/mizona <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/spawn">/spawn <i class="fa fa-copy"></i></button>
+									</div>
+									<p class="mc-cmd-desc">Moverte a la zona de trabajo, aldea cercana, tu casa o el inicio.</p>
+								</div>
+							</div>
+
+							<div class="mc-acc-item">
+								<button type="button" class="mc-acc-trigger" aria-expanded="false">
+									<span class="mc-acc-title"><i class="fa fa-briefcase"></i> Oficio y Avance</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<div class="mc-cmd-list">
+										<button type="button" class="mc-cmd-pill" data-copy="/rol">/rol <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/roles">/roles <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/estadisticas">/estadisticas <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/topclase">/topclase <i class="fa fa-copy"></i></button>
+									</div>
+									<p class="mc-cmd-desc">Elegir oficio, ver roles del grupo y consultar tu actividad.</p>
+								</div>
+							</div>
+
+							<div class="mc-acc-item">
+								<button type="button" class="mc-acc-trigger" aria-expanded="false">
+									<span class="mc-acc-title"><i class="fa fa-handshake-o"></i> Convivencia</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<div class="mc-cmd-list">
+										<button type="button" class="mc-cmd-pill" data-copy="/mipuntaje">/mipuntaje <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/ranking">/ranking <i class="fa fa-copy"></i></button>
+									</div>
+									<p class="mc-cmd-desc">Ver tu rango, puntos, misión del Banco Comunitario y Top 5.</p>
+								</div>
+							</div>
+
+							<div class="mc-acc-item">
+								<button type="button" class="mc-acc-trigger" aria-expanded="false">
+									<span class="mc-acc-title"><i class="fa fa-money"></i> Economía y Banco</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<div class="mc-cmd-list">
+										<button type="button" class="mc-cmd-pill" data-copy="/libreta">/libreta <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/saldo">/saldo <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/economia">/economia <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/pagar ">/pagar &lt;alumno&gt; &lt;monto&gt; <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/credito">/credito <i class="fa fa-copy"></i></button>
+									</div>
+									<p class="mc-cmd-desc">Abrir tu libreta en vivo, ver inflación/precios, transferir <code>CE</code> y gestionar créditos.</p>
+								</div>
+							</div>
+
+							<div class="mc-acc-item">
+								<button type="button" class="mc-acc-trigger" aria-expanded="false">
+									<span class="mc-acc-title"><i class="fa fa-university"></i> SAT y Tesorería</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<div class="mc-cmd-list">
+										<button type="button" class="mc-cmd-pill" data-copy="/sat">/sat <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/sat declarar">/sat declarar <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/sat pagar">/sat pagar <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/sat opinion">/sat opinion <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/tesoreria">/tesoreria <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/tesoreria votar ">/tesoreria votar &lt;1-8&gt; <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/tesoreria aportar ">/tesoreria aportar &lt;monto&gt; <i class="fa fa-copy"></i></button>
+									</div>
+									<p class="mc-cmd-desc">Declarar impuestos, consultar tu Opinión <code>32-D</code>, votar obras y aportar.</p>
+								</div>
+							</div>
+
+							<div class="mc-acc-item">
+								<button type="button" class="mc-acc-trigger" aria-expanded="false">
+									<span class="mc-acc-title"><i class="fa fa-lock"></i> Terreno y Cofres</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<div class="mc-cmd-list">
+										<button type="button" class="mc-cmd-pill" data-copy="/accesstrust ">/accesstrust <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/containertrust ">/containertrust <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/trust ">/trust <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/untrust ">/untrust <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/subdivideclaims">/subdivideclaims <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/abandonclaim">/abandonclaim <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/lock">/lock <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/unlock">/unlock <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/bolt transfer ">/bolt transfer &lt;alumno&gt; <i class="fa fa-copy"></i></button>
+										<button type="button" class="mc-cmd-pill" data-copy="/bolt modify add player ">/bolt modify add player &lt;alumno&gt; <i class="fa fa-copy"></i></button>
+									</div>
+									<p class="mc-cmd-desc">Administrar tu parcela, permisos graduados y contenedores.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- 1.6 Normas de Convivencia y Qué Evaluará tu Docente -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-check-square-o"></i> Normas de Convivencia y Qué Evaluará tu Docente</h3>
+						<p>
+							<strong>Reglas básicas:</strong> respeto total en chat y juego, cero robos o sabotajes, reforestar al talar, juego limpio sin trampas y resolver cualquier desacuerdo por medio del diálogo o mediación docente.
+						</p>
+						<h4 style="margin-top: 20px;">En qué se fija tu evaluación:</h4>
+						<div class="mc-expect-list">
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">1</span>
+								<div>Cumplimiento y aporte real en tu <strong>oficio</strong> dentro de los proyectos del grupo.</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">2</span>
+								<div>Uso solidario y equilibrado del <strong>Banco Comunitario</strong> y manejo responsable de tus <strong>créditos/SAT</strong>.</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">3</span>
+								<div>Calidad, creatividad y relación escolar de tus <strong>construcciones y obras</strong>.</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">4</span>
+								<div><strong>Convivencia respetuosa</strong> y reflexión sobre lo que aprendiste.</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- ===================================================== -->
+				<!-- VISTA 2: PADRES Y TUTORES                             -->
+				<!-- ===================================================== -->
+				<section id="vista-padres" class="mc-view-panel banner-theme-padres" role="tabpanel" aria-hidden="true">
+
+					<!-- 2.1 ¿Por Qué Utilizamos Minecraft en la Escuela? -->
+					<div class="mc-view-banner banner-padres">
+						<span class="mc-view-tag tag-padres">Vista Padres y Tutores</span>
+						<h2>Un laboratorio seguro donde el juego se convierte en habilidades para la vida real</h2>
+						<p style="margin-bottom: 0;">
+							Sabemos que muchas familias se preguntan qué aporta un entorno como Minecraft a la formación de bachillerato. En nuestro proyecto escolar, el juego funciona como un <strong>simulador vivo de comunidad</strong>: los jóvenes no compiten por destruir ni pasan horas sin propósito, sino que resuelven retos reales vinculados con sus materias y con la vida cotidiana de nuestra comunidad rural.
+						</p>
+					</div>
+
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-graduation-cap"></i> Qué aprende su hijo o hija en esta dinámica</h3>
+						<div class="mc-table-wrap">
+							<table class="mc-table">
+								<thead>
+									<tr>
+										<th style="width: 42%;">Dinámica dentro del servidor</th>
+										<th>Aprendizaje concreto para la vida real</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td><strong>Elegir uno de 8 Oficios</strong> <em>(Granjero, Ganadero, Cocinero, Minero, Talador, Constructor, Guardián, Explorador)</em></td>
+										<td>Trabajo en equipo, responsabilidad, división del trabajo e interdependencia comunitaria.</td>
+									</tr>
+									<tr>
+										<td><strong>Banco Comunitario y Puntaje de Convivencia</strong></td>
+										<td>Solidaridad, apoyo mutuo, cuidado de bienes comunes y reconocimiento al buen comportamiento.</td>
+									</tr>
+									<tr>
+										<td><strong>Precios Dinámicos e Inflación (<code>IPC</code>)</strong></td>
+										<td>Por qué producir todos lo mismo abarata los precios, cómo la escasez los eleva y cómo afecta la inflación al ahorro.</td>
+									</tr>
+									<tr>
+										<td><strong>Banco de Créditos y Servicio Comunitario</strong></td>
+										<td>Diferencia entre pedir prestado para producir vs. endeudarse sin control; consecuencias formativas y restaurativas si no se paga a tiempo.</td>
+									</tr>
+									<tr>
+										<td><strong>SAT Escolar y Tesorería Pública</strong></td>
+										<td>Qué son el RFC, el ISR progresivo, el IVA (con alimentos básicos exentos al <code>0 %</code>) y las deducciones; cómo los impuestos transparentes financian obras públicas.</td>
+									</tr>
+									<tr>
+										<td><strong>Construcción de 8 Obras Rurales</strong> <em>(Agua, Alumbrado, Clínica, Caminos, Vivero, Protección Civil, Biblioteca, Mercado Ejidal)</em></td>
+										<td>Participación ciudadana, presupuesto participativo y valor de la infraestructura comunitaria.</td>
+									</tr>
+									<tr>
+										<td><strong>Escrituración y Permisos de Casa/Taller</strong></td>
+										<td>Respeto a la propiedad ajena, acuerdos claros entre vecinos y mediación pacífica de conflictos.</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+
+					<!-- 2.2 Seguridad Digital, Privacidad y Cero Costos Extra -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-shield"></i> Seguridad Digital, Privacidad y Cero Costos Extra</h3>
+						<p>La tranquilidad de las familias es prioridad en el diseño del servidor:</p>
+
+						<div class="mc-feature-grid">
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-heart"></i></div>
+								<h4>Entorno pacífico y sin violencia entre alumnos</h4>
+								<p>El combate entre jugadores (<code>PvP</code>) está completamente desactivado en todo el servidor.</p>
+							</div>
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-ban"></i></div>
+								<h4>Protección contra sabotajes</h4>
+								<p>Los objetos destructivos (dinamita, lava, fuego descontrolado) están bloqueados para evitar daños al trabajo escolar.</p>
+							</div>
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-eye"></i></div>
+								<h4>Supervisión y auditoría docente</h4>
+								<p>El docente cuenta con herramientas de registro que permiten revisar incidentes de forma objetiva, revertir errores y aplicar <strong>mediación restaurativa</strong> (nunca humillante ni arbitraria).</p>
+							</div>
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-tablet"></i></div>
+								<h4>Accesible y gratuito</h4>
+								<p>El servidor escolar no tiene cuotas ni suscripciones, funciona en teléfonos Android, iOS y computadoras con Minecraft, y no requiere instalar programas de terceros ni VPNs.</p>
+							</div>
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-user-secret"></i></div>
+								<h4>Sin exposición de datos privados</h4>
+								<p>Los estudiantes participan únicamente con su nombre de usuario de Minecraft y un RFC escolar ficticio generado dentro del juego.</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- 2.3 Cómo Pueden Apoyar Desde Casa -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-home"></i> Cómo Pueden Apoyar Desde Casa</h3>
+						<div class="mc-expect-list">
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">1</span>
+								<div><strong>Converse sobre su experiencia:</strong> Pregúntele qué oficio eligió esta semana, qué obra comunitaria están construyendo o cómo le fue con sus ahorros, créditos y declaración del SAT Escolar.</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">2</span>
+								<div><strong>Conecte el juego con la vida cotidiana:</strong> Cuando vayan al mercado o hablen del presupuesto familiar, relacionen lo que vive en el servidor (precios que suben por escasez, importancia de no sobreendeudarse, utilidad del alumbrado o del agua comunitaria).</div>
+							</div>
+							<div class="mc-expect-item">
+								<span class="mc-num-badge">3</span>
+								<div><strong>Acuerden horarios saludables:</strong> El servidor apoya las actividades de clase y proyectos; conviene establecer tiempos equilibrados de uso de pantalla junto con sus demás tareas y descanso.</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- 2.4 Preguntas Frecuentes (FAQ) -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-question-circle"></i> Preguntas Frecuentes para Padres y Tutores (FAQ)</h3>
+
+						<div class="mc-accordion">
+							<div class="mc-acc-item open">
+								<button type="button" class="mc-acc-trigger" aria-expanded="true">
+									<span class="mc-acc-title">¿Mi hijo necesita una computadora costosa o un celular de gama alta?</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<p style="margin:0;">No. El servidor está optimizado para funcionar con fluidez en celulares Android/iOS y computadoras convencionales.</p>
+								</div>
+							</div>
+
+							<div class="mc-acc-item">
+								<button type="button" class="mc-acc-trigger" aria-expanded="false">
+									<span class="mc-acc-title">¿El acceso implica algún pago mensual o compras dentro del servidor?</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<p style="margin:0;">No. No existen tiendas de dinero real ni cobros escolares por participar; toda la economía usa una moneda ficticia interna llamada <strong>Créditos Escolares (<code>CE</code>)</strong>.</p>
+								</div>
+							</div>
+
+							<div class="mc-acc-item">
+								<button type="button" class="mc-acc-trigger" aria-expanded="false">
+									<span class="mc-acc-title">¿Cómo sabe el docente si mi hijo realmente está aprendiendo y no solo jugando?</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<p style="margin:0;">El servidor genera reportes objetivos de actividad productiva, trabajo colaborativo, aportes al Banco Comunitario, cumplimiento de responsabilidades financieras/fiscales y evidencias de los proyectos construidos, integrados a una rúbrica escolar transparente.</p>
+								</div>
+							</div>
+
+							<div class="mc-acc-item">
+								<button type="button" class="mc-acc-trigger" aria-expanded="false">
+									<span class="mc-acc-title">¿Qué ocurre si un alumno comete una falta o incumple un compromiso dentro del juego?</span>
+									<i class="fa fa-chevron-down mc-acc-chevron"></i>
+								</button>
+								<div class="mc-acc-body">
+									<p style="margin:0;">Se privilegia siempre el diálogo y la <strong>justicia restaurativa</strong>: si alguien deja objetos mal colocados en casa ajena se media su devolución; si incumple un crédito escolar, realiza trabajo comunitario temporal dentro del juego para resarcir su deuda y aprender la lección sin ser excluido.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- ===================================================== -->
+				<!-- VISTA 3: DOCENTES Y DIRECTIVOS                        -->
+				<!-- ===================================================== -->
+				<section id="vista-docentes" class="mc-view-panel banner-theme-docentes" role="tabpanel" aria-hidden="true">
+
+					<!-- 3.1 Fundamento Pedagógico y Vinculación Curricular -->
+					<div class="mc-view-banner banner-docentes">
+						<span class="mc-view-tag tag-docentes">Vista Docentes y Directivos</span>
+						<h2>Un ecosistema de Aprendizaje Basado en Proyectos (ABP) con evidencia cuantitativa y formativa</h2>
+						<p style="margin-bottom: 0;">
+							El proyecto <strong>Mundo Escolar Minecraft</strong> aplica principios de <strong>Construccionismo</strong>, <strong>gamificación con propósito</strong> y <strong>ciudadanía digital</strong>, permitiendo articular múltiples asignaturas del bachillerato rural sobre una misma experiencia compartida.
+						</p>
+					</div>
+
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-book"></i> Vinculación Curricular por Área / Asignatura</h3>
+						<div class="mc-table-wrap">
+							<table class="mc-table">
+								<thead>
+									<tr>
+										<th style="width: 30%;">Área / Asignatura</th>
+										<th>Contenidos trabajados dentro del servidor</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td><strong>Economía y Contabilidad</strong></td>
+										<td>Oferta y demanda real, inflación (<code>IPC</code>), PIB grupal, masa monetaria (<code>M1</code>), balance contable del Banco Comunitario, tasa de interés, crédito productivo vs. consumo, cultura contributiva (ISR marginal, IVA <code>0 %</code> canasta básica, deducciones CFDI, Opinión <code>32-D</code>).</td>
+									</tr>
+									<tr>
+										<td><strong>Matemáticas Aplicadas y Geometría</strong></td>
+										<td>Áreas y perímetros en parcelas exactas (<code>16 &times; 16</code> = 256 bloques), presupuestos de obra, cálculo de porcentajes, tasas marginales y coordenadas cartesianas <code>(X, Y, Z)</code>.</td>
+									</tr>
+									<tr>
+										<td><strong>Ecología y Desarrollo Sustentable</strong></td>
+										<td>Rotación y diversificación de cultivos nativos, riesgo del monocultivo, reforestación activa, manejo pecuario responsable y viveros ejidales.</td>
+									</tr>
+									<tr>
+										<td><strong>Formación Cívica y Ética</strong></td>
+										<td>Contrato social, presupuesto participativo, transparencia de la Tesorería Pública, respeto a la propiedad con permisos graduados y justicia restaurativa (Servicio Comunitario).</td>
+									</tr>
+									<tr>
+										<td><strong>Tecnología y Pensamiento Computacional</strong></td>
+										<td>Circuitos de Redstone (iluminación controlada, compuertas lógicas <code>AND</code>/<code>OR</code>/<code>NOT</code>, automatización segura) y alfabetización digital.</td>
+									</tr>
+									<tr>
+										<td><strong>Geografía e Historia</strong></td>
+										<td>Cartografía, orientación territorial, trazado de caminos sacacosechas y modelado histórico/cultural en proyectos de museo.</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+
+					<!-- 3.2 Componentes del Ecosistema Educativo -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-cubes"></i> Componentes del Ecosistema Educativo</h3>
+						<div class="mc-feature-grid">
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-users"></i></div>
+								<h4>1. 8 Oficios Interdependientes con Progresión por Convivencia</h4>
+								<p>Incentivan la colaboración real entre perfiles complementarios sin crear ventajas abusivas.</p>
+							</div>
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-bank"></i></div>
+								<h4>2. Doble Banca Complementaria</h4>
+								<p>
+									<em>Banco Comunitario:</em> fomenta solidaridad y cooperación (misión diaria de donación con registro contable).<br>
+									<em>Banco Privado y Créditos:</em> introduce precios dinámicos, política monetaria ligada al <code>IPC</code>, créditos responsables y Servicio Comunitario restaurativo.
+								</p>
+							</div>
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-university"></i></div>
+								<h4>3. SAT Escolar y Tesorería Pública Participativa</h4>
+								<p>Cierra la brecha entre pagar impuestos y observar beneficios tangibles: el <strong>100 %</strong> de lo recaudado desbloquea <strong>8 Obras Comunitarias Rurales</strong> y <strong>14 logros colectivos e individuales</strong>.</p>
+							</div>
+							<div class="mc-feature-card">
+								<div class="mc-f-icon"><i class="fa fa-gavel"></i></div>
+								<h4>4. Propiedad Responsable y Convivencia</h4>
+								<p>Escrituración territorial (<code>GriefPrevention</code> con 4 niveles de confianza), protección voluntaria de contenedores (<code>Bolt</code> sin bloqueos accidentales) y auditoría objetiva (<code>CoreProtect</code>).</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- 3.3 Evaluación Formativa Basada en Evidencia -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-line-chart"></i> Evaluación Formativa Basada en Evidencia (Analítica Docente)</h3>
+						<p>El servidor está diseñado para reducir la carga administrativa y ofrecer datos objetivos exportables a hojas de cálculo (Excel / Google Sheets):</p>
+						<ul class="mc-checklist">
+							<li><i class="fa fa-file-excel-o"></i> <strong>Reporte de Actividad y Oficios:</strong> tiempo efectivo, bloques trabajados, producción y distribución de roles.</li>
+							<li><i class="fa fa-file-excel-o"></i> <strong>Contabilidad del Banco Comunitario:</strong> Libro Diario y Balance neto por estudiante (aportes vs. retiros).</li>
+							<li><i class="fa fa-file-excel-o"></i> <strong>Reporte Económico, SAT y Obras:</strong> saldos <code>CE</code>, Score Crediticio, cartera vigente/mora, estado <code>32-D</code>, recaudación histórica y avance de las 8 obras.</li>
+							<li><i class="fa fa-file-excel-o"></i> <strong>Bitácora de Convivencia:</strong> historial cualitativo de reconocimientos, títulos honoríficos (<code>[Mecenas]</code>, <code>[Mentor]</code>, <code>[Constructor]</code>) y acuerdos de mediación.</li>
+						</ul>
+
+						<h4 style="margin-top: 26px;">Rúbrica Institucional Sugerida (25 % por criterio)</h4>
+						<div class="mc-rubric-grid">
+							<div class="mc-rubric-card">
+								<span class="mc-rubric-pct">25 %</span>
+								<h5>1. Aporte al rol y trabajo en equipo</h5>
+								<p>Colaboración y abastecimiento interdependiente.</p>
+							</div>
+							<div class="mc-rubric-card">
+								<span class="mc-rubric-pct">25 %</span>
+								<h5>2. Responsabilidad económica y cívica</h5>
+								<p>Uso solidario del Banco, manejo sano de crédito y cumplimiento SAT.</p>
+							</div>
+							<div class="mc-rubric-card">
+								<span class="mc-rubric-pct">25 %</span>
+								<h5>3. Calidad del producto disciplinar</h5>
+								<p>Construcción, circuito o proyecto vinculado a la asignatura.</p>
+							</div>
+							<div class="mc-rubric-card">
+								<span class="mc-rubric-pct">25 %</span>
+								<h5>4. Convivencia digital y metacognición</h5>
+								<p>Respeto territorial, mediación y reflexión de aprendizajes.</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- 3.4 Catálogo de Proyectos ABP Listos para Implementar -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-lightbulb-o"></i> Catálogo de Proyectos ABP Listos para Implementar</h3>
+						<div class="mc-abp-list">
+							<div class="mc-abp-card">
+								<span class="mc-abp-meta">2–3 semanas · Economía, Matemáticas, Cívica</span>
+								<h4>1. Cooperativa Rural y Economía de Aldea</h4>
+								<p>Producción diversificada, control de inflación e inauguración de obras con presupuesto participativo.</p>
+							</div>
+							<div class="mc-abp-card">
+								<span class="mc-abp-meta">1–2 semanas · Contabilidad, Cívica</span>
+								<h4>2. Micro-Proyectos de Cultura Contributiva (SAT Escolar)</h4>
+								<p>Análisis real de declaraciones, deducciones CFDI y transparencia presupuestal en Excel.</p>
+							</div>
+							<div class="mc-abp-card">
+								<span class="mc-abp-meta">2 semanas · Historia, Biología, Lenguaje</span>
+								<h4>3. Museo Vivo Interdisciplinario</h4>
+								<p>Salas temáticas construidas por equipos con recorrido evaluado entre pares.</p>
+							</div>
+							<div class="mc-abp-card">
+								<span class="mc-abp-meta">2 semanas · Informática, Física</span>
+								<h4>4. Laboratorio STEM de Redstone</h4>
+								<p>Iluminación controlada por palancas/sensores, compuertas lógicas y automatización.</p>
+							</div>
+							<div class="mc-abp-card">
+								<span class="mc-abp-meta">1–2 semanas · Geometría, Geografía</span>
+								<h4>5. Cartografía, Escala y Urbanismo</h4>
+								<p>Presupuestos exactos sobre lotes de <code>16 &times; 16</code> y planificación de infraestructura rural.</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- 3.5 Cómo Integrar Tu Materia al Proyecto -->
+					<div class="mc-card-block">
+						<h3 class="mc-block-title"><i class="fa fa-calendar-check-o"></i> Cómo Integrar Tu Materia al Proyecto</h3>
+						<p>Los docentes interesados en diseñar una secuencia didáctica o proyecto parcial dentro del <strong>Mundo Escolar Minecraft</strong> pueden coordinarse con el responsable del servidor para:</p>
+						<ul class="mc-checklist">
+							<li><i class="fa fa-check-circle"></i> Recibir el <strong>Manual Operativo Docente</strong> (comandos internos, auditoría y control remoto).</li>
+							<li><i class="fa fa-check-circle"></i> Reservar un área protegida o proyecto temático para su asignatura.</li>
+							<li><i class="fa fa-check-circle"></i> Solicitar los reportes CSV de evaluación al cierre de cada parcial.</li>
+						</ul>
+						<div style="margin-top: 22px;">
+							<a class="main-button icon-button" href="https://forms.office.com/r/i26fiZ5mMu" target="_blank" rel="noopener noreferrer">
+								Coordinar un proyecto con el plantel
+							</a>
+						</div>
+					</div>
+				</section>
+
+			</div>
+		</main>
+
+		<!-- Cierre Institucional del Proyecto -->
+		<section class="mc-institutional-cta">
+			<div class="container">
+				<h3>Proyecto Educativo <em>Mundo Escolar Minecraft</em></h3>
+				<p>Innovación Pedagógica, Educación Financiera y Ciudadanía Digital para Nuestra Comunidad Escolar — Telebachillerato Chichimantla Segundo.</p>
+				<a class="main-button icon-button" href="https://forms.office.com/r/i26fiZ5mMu" target="_blank" rel="noopener noreferrer">
+					Contacto / Coordinación del Plantel
+				</a>
+			</div>
+		</section>
+
+		<!-- Footer Institucional -->
+		<footer id="footer" class="section">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-5">
+						<div class="footer-logo">
+							<a class="logo" href="index.php">
+								<img src="./img/logo.jpg" alt="Logo Telebachillerato Chichimantla Segundo">
+							</a>
+						</div>
+					</div>
+
+					<div class="col-md-7">
+						<ul class="footer-nav">
+							<li><a href="index.php">Inicio Plantel</a></li>
+							<li><a href="gobernanzaia.html">Gobernanza IA</a></li>
+							<li><a href="#vista-alumnos" class="mc-nav-view" data-view="alumnos">Estudiantes</a></li>
+							<li><a href="#vista-padres" class="mc-nav-view" data-view="padres">Padres</a></li>
+							<li><a href="#vista-docentes" class="mc-nav-view" data-view="docentes">Docentes</a></li>
+						</ul>
+					</div>
+				</div>
+
+				<div id="bottom-footer" class="row">
+					<div class="col-md-4 col-md-push-8">
+						<ul class="footer-social">
+							<li><a href="https://www.facebook.com/TelebachilleratoChichimantlaII" class="facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa fa-facebook"></i></a></li>
+							<li><a href="https://www.instagram.com/tebaevchichimantlaii/" class="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa fa-instagram"></i></a></li>
+						</ul>
+					</div>
+
+					<div class="col-md-8 col-md-pull-4">
+						<div class="footer-copyright">
+							<span>&copy; Copyright 2026. Telebachillerato Chichimantla Segundo. | Edición Web: <i class="fa fa-heart-o" aria-hidden="true"></i> por <a href="#">Manuel Alejandro Azuara Velázquez</a></span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!-- /Footer -->
+
+		<!-- Toast notification for copy feedback -->
+		<div id="mc-toast" class="mc-toast" role="status" aria-live="polite"></div>
+
+		<!-- preloader -->
+		<div id='preloader'><div class='preloader'></div></div>
+		<!-- /preloader -->
+
+		<!-- jQuery Plugins -->
+		<script type="text/javascript" src="js/jquery.min.js"></script>
+		<script type="text/javascript" src="js/bootstrap.min.js"></script>
+		<script type="text/javascript" src="js/main.js"></script>
+		<script type="text/javascript" src="js/minecraft.js"></script>
+	</body>
+</html>
