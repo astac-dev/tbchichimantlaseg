@@ -14,3 +14,4 @@
   - Se integró la sección `#mundo-minecraft` y los enlaces de navegación en `index.php`, y se actualizó `.env.example` con variables de ejemplo para despliegue FTP (manteniendo `.env` excluido de Git).
   - Se publicó la actualización en el servidor de producción (`tbchichimantlaseg.edu.mx`).
   - **Seguridad en Mundo Escolar Minecraft:** Se retiraron la dirección pública y el puerto del servidor de `mundominecraft.html` para evitar accesos externos no autorizados; ahora se indica a los estudiantes solicitar los datos de conexión vigentes directamente a su docente.
+  - **Ejemplos de comandos en Vista Estudiantes:** Se añadieron reglas rápidas de sintaxis y ejemplos prácticos paso a paso en las 6 categorías de comandos de `mundominecraft.html` (con estilos en `css/minecraft.css`) para orientar el uso adecuado por parte del alumnado.
