@@ -85,14 +85,14 @@
 		if (options.scrollTo) {
 			var dest = document.querySelector(options.scrollTo);
 			if (dest) {
-				var headerOffset = 136;
+				var headerOffset = 82;
 				var topPos = dest.getBoundingClientRect().top + window.pageYOffset - headerOffset;
 				window.scrollTo({ top: Math.max(topPos, 0), behavior: 'smooth' });
 			}
 		} else if (options.scroll) {
 			var tabsBar = document.getElementById('selector-vistas');
 			if (tabsBar) {
-				var barPos = tabsBar.getBoundingClientRect().top + window.pageYOffset - 76;
+				var barPos = tabsBar.getBoundingClientRect().top + window.pageYOffset;
 				window.scrollTo({ top: Math.max(barPos, 0), behavior: 'smooth' });
 			}
 		}

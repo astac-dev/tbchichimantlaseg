@@ -37,67 +37,88 @@
 	</head>
 	<body class="mc-page">
 
-		<!-- Header -->
-		<header id="header" class="mc-header">
+		<!-- Header (mismo patrón institucional que index.php y gobernanzaia.html) -->
+		<header id="header" class="transparent-nav">
 			<div class="container">
 				<div class="navbar-header">
+					<!-- Logo -->
 					<div class="navbar-brand">
-						<div class="mc-brand-wrap">
-							<a class="logo" href="index.php" title="Volver al portal del Telebachillerato Chichimantla Segundo">
-								<img src="./img/logo-alt.jpg" alt="Logo Telebachillerato Chichimantla Segundo">
-							</a>
-							<a href="#inicio" class="mc-brand-text">
-								Mundo Escolar Minecraft
-								<small>Telebachillerato Chichimantla Segundo</small>
-							</a>
-						</div>
+						<a class="logo" href="index.php" title="Volver al sitio del Telebachillerato Chichimantla Segundo">
+							<img src="./img/logo-alt.jpg" alt="Logo Telebachillerato Chichimantla Segundo">
+						</a>
 					</div>
+					<!-- /Logo -->
 
 					<!-- Mobile toggle -->
 					<button class="navbar-toggle" type="button" aria-label="Abrir menú de navegación">
 						<span></span>
 					</button>
+					<!-- /Mobile toggle -->
 				</div>
 
 				<!-- Navigation -->
 				<nav id="nav" aria-label="Navegación principal Mundo Escolar Minecraft">
 					<ul class="main-menu nav navbar-nav navbar-right">
+						<li><a href="index.php">Plantel</a></li>
 						<li><a href="#inicio">Inicio</a></li>
 						<li><a href="#vista-alumnos" class="mc-nav-view active-nav" data-view="alumnos">Estudiantes</a></li>
 						<li><a href="#vista-padres" class="mc-nav-view" data-view="padres">Padres y Tutores</a></li>
 						<li><a href="#vista-docentes" class="mc-nav-view" data-view="docentes">Docentes</a></li>
-						<li><a href="#como-conectarse" class="nav-cta-btn"><i class="fa fa-plug"></i> Cómo conectarse</a></li>
+						<li><a href="#como-conectarse" class="nav-connect-link">Cómo conectarse</a></li>
 					</ul>
 				</nav>
+				<!-- /Navigation -->
 			</div>
 		</header>
 		<!-- /Header -->
 
-		<!-- PORTADA INSTITUCIONAL (#inicio) -->
-		<section id="inicio" class="mc-hero">
-			<div class="container text-center">
-				<div>
-					<a href="index.php" class="mc-breadcrumb-back">
-						<i class="fa fa-arrow-left"></i> Volver al sitio del Telebachillerato Chichimantla Segundo
-					</a>
+		<!-- Hero Area (mismo estilo institucional que index.php y gobernanzaia.html) -->
+		<div id="inicio" class="hero-area">
+			<!-- Background Image -->
+			<div class="bg-image bg-parallax overlay" style="background-image:url(./img/home-background.jpg)"></div>
+			<!-- /Background Image -->
+
+			<div class="home-wrapper">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-10 col-md-offset-1 text-center">
+							<div class="mc-badge">
+								Innovación Educativa · Aprendizaje Basado en Proyectos · Cross-Play
+							</div>
+							<h1 class="white-text">Mundo Escolar Minecraft: Aprender Haciendo en Comunidad</h1>
+							<p class="lead white-text mc-hero-subtitle">
+								Un aula virtual segura, gratuita y accesible desde celular o computadora, donde nuestros estudiantes viven en la práctica la <strong>colaboración por oficios, la educación financiera realista, la cultura contributiva y la construcción de obras comunitarias rurales</strong>.
+							</p>
+							<div class="mc-hero-actions">
+								<a class="main-button icon-button" href="#como-conectarse">Cómo conectarse</a>
+								<a class="mc-hero-secondary-link" href="#selector-vistas">Explorar guías</a>
+							</div>
+						</div>
+					</div>
 				</div>
+			</div>
+		</div>
+		<!-- /Hero Area -->
 
-				<div class="mc-badge">
-					Innovación Educativa · Aprendizaje Basado en Proyectos · Cross-Play
+		<!-- PORTADA INSTITUCIONAL: Selector Visual de las 3 Vistas + 4 Indicadores -->
+		<section class="section mc-intro-section">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-10 col-md-offset-1 text-center">
+						<div class="section-header">
+							<h2>Elige tu Perfil en la Comunidad Escolar</h2>
+							<hr class="mc-intro-divider">
+							<p class="lead">Consulta la guía diseñada específicamente para estudiantes, padres de familia o docentes del Telebachillerato Chichimantla Segundo.</p>
+						</div>
+					</div>
 				</div>
-
-				<h1>Mundo Escolar Minecraft: Aprender Haciendo en Comunidad</h1>
-
-				<p class="mc-hero-subtitle">
-					Un aula virtual segura, gratuita y accesible desde celular o computadora, donde nuestros estudiantes viven en la práctica la <strong>colaboración por oficios, la educación financiera realista, la cultura contributiva y la construcción de obras comunitarias rurales</strong>.
-				</p>
 
 				<!-- Selector Visual de las 3 Vistas -->
 				<div class="mc-audience-grid" role="group" aria-label="Selector de audiencia">
 					<div class="mc-audience-col">
 						<article class="mc-audience-card is-active" data-audience="alumnos" tabindex="0" role="button" aria-label="Ir a la vista de Estudiantes">
 							<div>
-								<span class="mc-audience-icon" aria-hidden="true">🎒</span>
+								<div class="mc-audience-icon-circle" aria-hidden="true"><i class="fa fa-graduation-cap"></i></div>
 								<h3>Estudiantes</h3>
 								<p>Cómo conectarte, elegir tu oficio, usar el Banco, el SAT, proteger tu casa y consultar todos tus comandos.</p>
 							</div>
@@ -108,7 +129,7 @@
 					<div class="mc-audience-col">
 						<article class="mc-audience-card" data-audience="padres" tabindex="0" role="button" aria-label="Ir a la vista de Padres y Tutores">
 							<div>
-								<span class="mc-audience-icon" aria-hidden="true">👨‍👩‍👧‍👦</span>
+								<div class="mc-audience-icon-circle" aria-hidden="true"><i class="fa fa-users"></i></div>
 								<h3>Padres y Tutores</h3>
 								<p>Qué aprenden sus hijos, cómo garantizamos seguridad digital sin violencia y cómo apoyar desde casa.</p>
 							</div>
@@ -119,7 +140,7 @@
 					<div class="mc-audience-col">
 						<article class="mc-audience-card" data-audience="docentes" tabindex="0" role="button" aria-label="Ir a la vista de Docentes">
 							<div>
-								<span class="mc-audience-icon" aria-hidden="true">🎓</span>
+								<div class="mc-audience-icon-circle" aria-hidden="true"><i class="fa fa-book"></i></div>
 								<h3>Docentes</h3>
 								<p>Modelo pedagógico, vinculación curricular, evaluación basada en evidencias y proyectos ABP.</p>
 							</div>
@@ -932,16 +953,24 @@
 			</div>
 		</main>
 
-		<!-- Cierre Institucional del Proyecto -->
-		<section class="mc-institutional-cta">
+		<!-- Cierre Institucional del Proyecto (mismo estilo que #contact-cta de index.php) -->
+		<div id="contact-cta" class="section">
+			<!-- Background Image -->
+			<div class="bg-image bg-parallax overlay" style="background-image:url(./img/cta2-background.jpg)"></div>
+			<!-- /Background Image -->
 			<div class="container">
-				<h3>Proyecto Educativo <em>Mundo Escolar Minecraft</em></h3>
-				<p>Innovación Pedagógica, Educación Financiera y Ciudadanía Digital para Nuestra Comunidad Escolar — Telebachillerato Chichimantla Segundo.</p>
-				<a class="main-button icon-button" href="https://forms.office.com/r/i26fiZ5mMu" target="_blank" rel="noopener noreferrer">
-					Contacto / Coordinación del Plantel
-				</a>
+				<div class="row">
+					<div class="col-md-8 col-md-offset-2 text-center">
+						<h2 class="white-text">Proyecto Educativo Mundo Escolar Minecraft</h2>
+						<p class="lead white-text">Innovación Pedagógica, Educación Financiera y Ciudadanía Digital para Nuestra Comunidad Escolar — Telebachillerato Chichimantla Segundo.</p>
+						<a class="main-button icon-button" href="https://forms.office.com/r/i26fiZ5mMu" target="_blank" rel="noopener noreferrer">
+							Contacto / Coordinación del Plantel
+						</a>
+					</div>
+				</div>
 			</div>
-		</section>
+		</div>
+		<!-- /Cierre Institucional -->
 
 		<!-- Footer Institucional -->
 		<footer id="footer" class="section">

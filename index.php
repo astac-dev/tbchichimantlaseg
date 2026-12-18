@@ -311,15 +311,12 @@
 		<!-- /Uso de la IA -->
 
 		<!-- Mundo Escolar Minecraft -->
-		<div id="mundo-minecraft" class="section" style="background: linear-gradient(135deg, #f3f9f4 0%, #eef4f8 100%); border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+		<div id="mundo-minecraft" class="section" style="background-color: #f4f7f6; border-top: 1px solid #EBEBEB; border-bottom: 1px solid #EBEBEB;">
 			<!-- container -->
 			<div class="container">
 				<!-- row -->
 				<div class="row">
 					<div class="section-header text-center">
-						<span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eaf6ec; color:#2e7d32; font-size:12px; font-weight:700; letter-spacing:0.5px; margin-bottom:12px; border:1px solid #bbf7d0;">
-							Innovación Educativa · Aprendizaje Basado en Proyectos · Cross-Play
-						</span>
 						<h2>Mundo Escolar Minecraft</h2>
 						<p class="lead">Un aula virtual segura, gratuita y multiplataforma donde nuestros estudiantes practican oficios, educación financiera, cultura contributiva, convivencia digital y obras comunitarias rurales.</p>
 					</div>
@@ -328,24 +325,24 @@
 
 				<div class="row">
 					<div class="col-md-4" style="margin-bottom:20px;">
-						<div style="background:#fff; border-radius:10px; padding:24px; height:100%; border-top:4px solid #2e7d32; box-shadow:0 4px 14px rgba(0,0,0,0.06);">
-							<h4 style="margin-top:0; color:#1f2a37;">&#127890; Estudiantes</h4>
-							<p style="font-size:14px; margin-bottom:16px;">Cómo conectarte desde celular o PC, elegir tu oficio, usar el Banco, el SAT, proteger tu casa y consultar tus comandos.</p>
-							<a href="mundominecraft.html#vista-alumnos" style="color:#2e7d32;">Ir a la guía de Estudiantes &rarr;</a>
+						<div style="background:#fff; border-radius:8px; padding:26px 24px; border:1px solid #EBEBEB; border-top:4px solid #FF6700; box-shadow:0px 5px 15px rgba(0,0,0,0.05);">
+							<h4 style="margin-top:0; color:#374050;"><i class="fa fa-graduation-cap" style="color:#FF6700; margin-right:8px;"></i>Estudiantes</h4>
+							<p style="font-size:14.5px; margin-bottom:16px;">Cómo participar, elegir tu oficio, usar el Banco, el SAT, proteger tu casa y consultar ejemplos prácticos de comandos.</p>
+							<a href="mundominecraft.html#vista-alumnos" style="color:#FF6700;">Ir a la guía de Estudiantes &rarr;</a>
 						</div>
 					</div>
 					<div class="col-md-4" style="margin-bottom:20px;">
-						<div style="background:#fff; border-radius:10px; padding:24px; height:100%; border-top:4px solid #1565c0; box-shadow:0 4px 14px rgba(0,0,0,0.06);">
-							<h4 style="margin-top:0; color:#1f2a37;">&#128106; Padres y Tutores</h4>
-							<p style="font-size:14px; margin-bottom:16px;">Qué aprenden sus hijos, cómo garantizamos seguridad digital sin violencia y cómo apoyar desde casa.</p>
-							<a href="mundominecraft.html#vista-padres" style="color:#1565c0;">Información para Padres y Tutores &rarr;</a>
+						<div style="background:#fff; border-radius:8px; padding:26px 24px; border:1px solid #EBEBEB; border-top:4px solid #0056b3; box-shadow:0px 5px 15px rgba(0,0,0,0.05);">
+							<h4 style="margin-top:0; color:#374050;"><i class="fa fa-users" style="color:#0056b3; margin-right:8px;"></i>Padres y Tutores</h4>
+							<p style="font-size:14.5px; margin-bottom:16px;">Qué aprenden sus hijos, cómo garantizamos seguridad digital sin violencia y cómo apoyar desde casa.</p>
+							<a href="mundominecraft.html#vista-padres" style="color:#0056b3;">Información para Padres y Tutores &rarr;</a>
 						</div>
 					</div>
 					<div class="col-md-4" style="margin-bottom:20px;">
-						<div style="background:#fff; border-radius:10px; padding:24px; height:100%; border-top:4px solid #5e35b1; box-shadow:0 4px 14px rgba(0,0,0,0.06);">
-							<h4 style="margin-top:0; color:#1f2a37;">&#127891; Docentes</h4>
-							<p style="font-size:14px; margin-bottom:16px;">Modelo pedagógico, vinculación curricular, evaluación basada en evidencias y proyectos ABP listos para implementar.</p>
-							<a href="mundominecraft.html#vista-docentes" style="color:#5e35b1;">Ver enfoque para Docentes &rarr;</a>
+						<div style="background:#fff; border-radius:8px; padding:26px 24px; border:1px solid #EBEBEB; border-top:4px solid #374050; box-shadow:0px 5px 15px rgba(0,0,0,0.05);">
+							<h4 style="margin-top:0; color:#374050;"><i class="fa fa-book" style="color:#374050; margin-right:8px;"></i>Docentes</h4>
+							<p style="font-size:14.5px; margin-bottom:16px;">Modelo pedagógico, vinculación curricular, evaluación basada en evidencias y proyectos ABP listos para implementar.</p>
+							<a href="mundominecraft.html#vista-docentes" style="color:#374050;">Ver enfoque para Docentes &rarr;</a>
 						</div>
 					</div>
 				</div>
