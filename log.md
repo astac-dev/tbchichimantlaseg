@@ -22,3 +22,4 @@
     - Se mejoró el menú hamburguesa móvil en `css/style.css` y `js/main.js` (ícono visible sobre fondo oscuro, espaciado compacto de enlaces, cierre automático al tocar un enlace o fuera del menú, logo escalado a 64 px en celular y desactivación de `background-attachment: fixed` en móviles).
     - Se ajustaron paddings, tipografía, alineación y modal Lightbox para pantallas pequeñas en `gobernanzaia.html`.
     - Se optimizaron las cuadrículas (`minmax(min(..., 100%), 1fr)`), envoltorio de comandos largos y tablas apiladas en tarjetas móviles sin scroll horizontal en `css/minecraft.css`.
+  - **Tabla curricular MCCEMS (1.° a 6.° semestre) en Vista Docentes:** Se agregó en `mundominecraft.html` una tabla completa por semestre (1.er a 6.° semestre del bachillerato en México bajo el MCCEMS) con las UAC oficiales y su relación pedagógica con Mundo Escolar Minecraft, totalmente responsiva en tarjetas apiladas con etiquetas en móvil (`css/minecraft.css`).
