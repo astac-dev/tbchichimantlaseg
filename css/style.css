@@ -28,6 +28,10 @@ Table OF Contents
 	General
 \*------------------------------------*/
 /* --- typography --- */
+html {
+	overflow-x: hidden;
+}
+
 body {
     font-family: 'Montserrat', sans-serif;
 	font-size: 15px;
@@ -160,6 +164,10 @@ blockquote:before{
 	border: 2px solid transparent;
 	border-radius: 40px;
 	color: #FFF;
+	max-width: 100%;
+	white-space: normal;
+	line-height: 1.4;
+	text-align: center;
 	-webkit-transition:0.2s all;
 	transition:0.2s all;
 }
@@ -299,24 +307,35 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focu
 
 /* -- Mobile Nav -- */
 @media only screen and (max-width: 767px) {
+	#header.transparent-nav {
+		height: 84px;
+	}
+
+	.navbar-brand .logo {
+		width: 64px;
+		height: 64px;
+		margin-top: 10px;
+	}
+
 	#nav {
 		position: fixed;
 		top: 0;
 		right: 0;
 		width: 0%;
-		max-width:250px;
+		max-width:270px;
 		height: 100vh;
+		overflow-y: auto;
 		background: #FFF;
-		-webkit-box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.1);
-		        box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.1);
-		padding-top: 80px;
+		-webkit-box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.18);
+		        box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.18);
+		padding-top: 84px;
 		padding-bottom: 40px;
 		-webkit-transform: translateX(100%);
 		    -ms-transform: translateX(100%);
 		        transform: translateX(100%);
 		-webkit-transition: 0.4s all cubic-bezier(.77,0,.18,1);
 		transition: 0.4s all cubic-bezier(.77,0,.18,1);
-		z-index:9;
+		z-index:998;
 	}
 
 	#header.nav-collapse #nav{
@@ -330,10 +349,46 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focu
 		margin:0;
 	}
 	
+	#header.transparent-nav .main-menu li a,
 	.main-menu li a {
 		color: #374050 !important;
-		display: inline-block;
-		margin-left: 40px;
+		display: block;
+		line-height: 24px !important;
+		padding: 12px 24px;
+		margin-left: 0;
+		border-bottom: 1px solid #f2f2f2;
+	}
+
+	#header.transparent-nav .navbar-toggle {
+		top: 18px;
+		right: 15px;
+		width: 44px;
+		height: 44px;
+		margin-top: 0;
+		border-radius: 6px;
+		background-color: rgba(55, 64, 80, 0.55);
+		border: 1px solid rgba(255, 255, 255, 0.35);
+		z-index: 999;
+	}
+
+	#header.transparent-nav .navbar-toggle > span,
+	#header.transparent-nav .navbar-toggle > span:before,
+	#header.transparent-nav .navbar-toggle > span:after {
+		background-color: #FFF;
+	}
+
+	#header.transparent-nav.nav-collapse .navbar-toggle {
+		background-color: transparent;
+		border-color: transparent;
+	}
+
+	#header.transparent-nav.nav-collapse .navbar-toggle > span {
+		background: transparent;
+	}
+
+	#header.transparent-nav.nav-collapse .navbar-toggle > span:before,
+	#header.transparent-nav.nav-collapse .navbar-toggle > span:after {
+		background-color: #374050;
 	}
 }
 
@@ -347,15 +402,41 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focu
 
 .logo-micro img {
     height: 50px; /* Ajusta la altura del logo */
+    max-width: 100%;
+    width: auto;
     display: block; /* Asegura que la imagen se centre */
     margin: 0 auto; /* Centra horizontalmente la imagen dentro del contenedor */
 }
 
 .logo-show img {
-    height: 250px; /* Ajusta la altura del logo */
+    max-height: 250px; /* Ajusta la altura del logo */
+    max-width: 100%;
+    height: auto;
 	border-radius: 10px; /* Esquinas redondeadas */
     display: block; /* Asegura que la imagen se centre */
     margin: 0 auto; /* Centra horizontalmente la imagen dentro del contenedor */
+}
+
+/* -- Responsive Map Embed -- */
+.map-responsive {
+	position: relative;
+	width: 100%;
+	max-width: 720px;
+	margin: 20px auto 0;
+	padding-bottom: 65%;
+	height: 0;
+	overflow: hidden;
+	border-radius: 8px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.map-responsive iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100% !important;
+	height: 100% !important;
+	border: 0;
 }
 
 /* -- Mobile Toggle Btn -- */
@@ -1213,6 +1294,11 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focu
 	Responsive
 \*------------------------------------*/
 @media only screen and (max-width: 991px) {
+	/* Evitar bug de background-attachment: fixed en iOS/Android */
+	.bg-image.bg-parallax {
+		background-attachment: scroll;
+	}
+
 	.section-header h2 {
 		font-size:24px;
 	}
@@ -1272,9 +1358,43 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focu
 }
 
 @media only screen and (max-width: 767px) {
+	.section {
+		padding-top: 56px;
+		padding-bottom: 56px;
+	}
+
 	/*-- Hero area --*/
+	#home.hero-area {
+		height: auto;
+		min-height: 460px;
+		padding-top: 120px;
+		padding-bottom: 64px;
+	}
+
+	#home.hero-area .home-wrapper {
+		position: relative;
+		top: auto;
+		-webkit-transform: none;
+		    -ms-transform: none;
+		        transform: none;
+	}
+
 	.hero-area h1 {
-		font-size:30px;
+		font-size:28px;
+		line-height: 1.3;
+	}
+
+	.hero-area .lead {
+		font-size: 16px;
+	}
+
+	.logo-micro img {
+		height: 38px;
+	}
+
+	.main-button {
+		padding: 10px 22px;
+		font-size: 14px;
 	}
 
 	/* -- Breadcrumb -- */
@@ -1286,9 +1406,30 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focu
 	.post-pagination .pages {
 		display:none;
 	}
+
+	/*-- Footer nav wrap --*/
+	.footer-nav li {
+		margin-left: 8px;
+		margin-right: 8px;
+	}
 }
 
 @media only screen and (max-width: 480px) {
+	.hero-area h1 {
+		font-size: 24px;
+	}
+
+	.feature .feature-icon {
+		width: 56px;
+		height: 56px;
+		line-height: 56px;
+		font-size: 22px;
+	}
+
+	.feature-content {
+		padding-left: 72px;
+	}
+
 	/*-- Courses --*/
 	#courses-wrapper [class*='col-xs'] {
 		width:100%;

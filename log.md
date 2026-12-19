@@ -16,3 +16,9 @@
   - **Seguridad en Mundo Escolar Minecraft:** Se retiraron la dirección pública y el puerto del servidor de `mundominecraft.html` para evitar accesos externos no autorizados; ahora se indica a los estudiantes solicitar los datos de conexión vigentes directamente a su docente.
   - **Ejemplos de comandos en Vista Estudiantes:** Se añadieron reglas rápidas de sintaxis y ejemplos prácticos paso a paso en las 6 categorías de comandos de `mundominecraft.html` (con estilos en `css/minecraft.css`) para orientar el uso adecuado por parte del alumnado.
   - **Armonización visual institucional:** Se unificó `mundominecraft.html`, `css/minecraft.css`, `js/minecraft.js` y la sección `#mundo-minecraft` de `index.php` con la identidad gráfica oficial de `index.php` y `gobernanzaia.html` (header `.transparent-nav`, hero `.hero-area` con `home-background.jpg`, paleta `#374050` / `#FF6700` / `#0056b3`, fondo `#f4f7f6` y cierre CTA con `cta2-background.jpg`).
+- **2026-12-19**:
+  - **Auditoría y mejoras responsivas móviles en todo el sitio (`index.php`, `gobernanzaia.html`, `mundominecraft.html`, `css/style.css`, `css/minecraft.css`, `js/main.js`):**
+    - Se corrigió el mapa de Google embebido de ancho fijo (`600px`) en `index.php` envolviéndolo en un contenedor responsivo `.map-responsive`, además de corregir ID duplicado y etiqueta de cierre extra.
+    - Se mejoró el menú hamburguesa móvil en `css/style.css` y `js/main.js` (ícono visible sobre fondo oscuro, espaciado compacto de enlaces, cierre automático al tocar un enlace o fuera del menú, logo escalado a 64 px en celular y desactivación de `background-attachment: fixed` en móviles).
+    - Se ajustaron paddings, tipografía, alineación y modal Lightbox para pantallas pequeñas en `gobernanzaia.html`.
+    - Se optimizaron las cuadrículas (`minmax(min(..., 100%), 1fr)`), envoltorio de comandos largos y tablas apiladas en tarjetas móviles sin scroll horizontal en `css/minecraft.css`.

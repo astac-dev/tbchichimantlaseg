@@ -479,7 +479,7 @@ body.mc-page {
 /* ---------- Listas Numeradas ---------- */
 .mc-expect-list {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
 	gap: 14px;
 	margin-top: 18px;
 }
@@ -635,7 +635,7 @@ body.mc-page {
 /* 8 Oficios */
 .mc-roles-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
 	gap: 12px;
 	margin-top: 14px;
 }
@@ -683,7 +683,7 @@ body.mc-page {
 /* 8 Obras Rurales */
 .mc-works-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr));
 	gap: 10px;
 	margin-top: 14px;
 }
@@ -729,7 +729,7 @@ body.mc-page {
 /* ---------- Niveles de Confianza ---------- */
 .mc-trust-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
 	gap: 14px;
 	margin: 16px 0;
 }
@@ -791,6 +791,7 @@ body.mc-page {
 }
 
 .mc-acc-trigger .mc-acc-chevron {
+	flex-shrink: 0;
 	transition: transform 0.25s ease;
 	color: var(--mc-muted);
 }
@@ -831,11 +832,15 @@ body.mc-page {
 	display: inline-flex;
 	align-items: center;
 	gap: 6px;
+	max-width: 100%;
+	white-space: normal;
+	text-align: left;
+	word-break: break-word;
 	background: var(--mc-slate);
 	color: #ffffff;
 	font-family: Consolas, Monaco, 'Courier New', monospace;
 	font-size: 13px;
-	padding: 6px 11px;
+	padding: 7px 11px;
 	border-radius: 5px;
 	border: none;
 	cursor: pointer;
@@ -984,7 +989,7 @@ body.mc-page {
 /* ---------- Tarjetas de Seguridad y Ecosistema ---------- */
 .mc-feature-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
 	gap: 16px;
 }
 
@@ -1028,7 +1033,7 @@ body.mc-page {
 /* ---------- Rúbrica ---------- */
 .mc-rubric-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
 	gap: 14px;
 	margin-top: 16px;
 }
@@ -1068,7 +1073,7 @@ body.mc-page {
 /* ---------- Proyectos ABP ---------- */
 .mc-abp-list {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
 	gap: 16px;
 }
 
@@ -1237,6 +1242,56 @@ body.mc-page {
 		left: 16px;
 		right: 16px;
 		bottom: 16px;
+		text-align: center;
+	}
+
+	/* Apilar tablas de 2 columnas como tarjetas legibles en móvil (sin scroll horizontal) */
+	.mc-table-wrap {
+		border: none;
+		overflow: visible;
+	}
+
+	.mc-table,
+	.mc-table tbody,
+	.mc-table tr,
+	.mc-table td {
+		display: block;
+		width: 100%;
+	}
+
+	.mc-table thead {
+		display: none;
+	}
+
+	.mc-table tbody tr {
+		background: #fafafa !important;
+		border: 1px solid var(--mc-border);
+		border-left: 4px solid var(--mc-slate);
+		border-radius: var(--mc-radius);
+		margin-bottom: 12px;
+		padding: 12px 14px;
+	}
+
+	.banner-theme-padres .mc-table tbody tr {
+		border-left-color: var(--mc-blue);
+	}
+
+	.mc-table tbody td {
+		padding: 4px 0;
+		border-top: none;
+	}
+
+	.mc-table tbody td:first-child {
+		color: var(--mc-slate);
+		padding-bottom: 6px;
+		margin-bottom: 6px;
+		border-bottom: 1px dashed #e2e8f0;
+	}
+
+	.mc-hero-actions .main-button,
+	.mc-hero-actions .mc-hero-secondary-link {
+		width: 100%;
+		max-width: 300px;
 		text-align: center;
 	}
 }

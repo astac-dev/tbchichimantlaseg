@@ -276,7 +276,7 @@
 					<div class="col-md-6">
 						<p class="lead white-text">Cualificados por organismos educativos internacionales.</p>
 						<p class="logo-show"><img src="./img/showcase2024.png" alt="Showcase School 2024"/></p>
-						<br><a class="main-button icon-button" a href="https://www.microsoft.com/en-us/education/blog/2024/11/welcome-the-2024-2025-mie-experts-and-microsoft-showcase-schools/?msockid=0c550314a2e06d762b7d117da3996c54" target="_blank">Programa Showcase School.</a>
+						<br><a class="main-button icon-button" href="https://www.microsoft.com/en-us/education/blog/2024/11/welcome-the-2024-2025-mie-experts-and-microsoft-showcase-schools/?msockid=0c550314a2e06d762b7d117da3996c54" target="_blank">Programa Showcase School.</a>
 					</div>
 
 				</div>
@@ -414,26 +414,27 @@
 		</div>
 		<!-- /Contact CTA -->
 
-			<div id="contact-cta" class="section">
+		<!-- Ubicación -->
+		<div id="ubicacion-cta" class="section">
 
-				<div class="bg-image bg-parallax overlay" style="background-image:url(./img/cta2-background.jpg)"></div>
-				<div class="container">
-					<!-- row -->
-					<div class="row">
+			<div class="bg-image bg-parallax overlay" style="background-image:url(./img/cta2-background.jpg)"></div>
+			<div class="container">
+				<!-- row -->
+				<div class="row">
 
-						<div class="col-md-8 col-md-offset-2 text-center">
-							<h2 class="white-text">Ubicación</h2>
-							<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d70838.36791424746!2d-97.4814299!3d20.6928487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85da17b10239a8ff%3A0xc573ff0518bb298f!2sTelebachillerato%20Chichimantla%20Segundo!5e1!3m2!1ses-419!2smx!4v1762809363057!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+					<div class="col-md-8 col-md-offset-2 text-center">
+						<h2 class="white-text">Ubicación</h2>
+						<div class="map-responsive">
+							<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d70838.36791424746!2d-97.4814299!3d20.6928487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85da17b10239a8ff%3A0xc573ff0518bb298f!2sTelebachillerato%20Chichimantla%20Segundo!5e1!3m2!1ses-419!2smx!4v1762809363057!5m2!1ses-419!2smx" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de ubicación Telebachillerato Chichimantla Segundo"></iframe>
 						</div>
-
 					</div>
-					<!-- /row -->
 
 				</div>
-				</div>
+				<!-- /row -->
 
+			</div>
 		</div>
-		<!-- /Contact CTA -->
+		<!-- /Ubicación -->
 
 		<!-- Footer -->
 		<footer id="footer" class="section">
